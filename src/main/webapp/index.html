@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Inicial - Testes com Servlets</title>
+</head>
+<body>
+    <h1>Testes com Servlets HTTP</h1>
+    <ul>
+        <li><a href="headers">🔎 Análise de Cabeçalhos (GET)</a></li>
+        <li>
+            📩 Manipulação de Corpo da Requisição (POST)<br>
+            <form action="request-body" method="POST">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br>
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="3" cols="30" required></textarea><br>
+                <button type="submit">Enviar</button>
+            </form>
+        </li>
+        <li><a href="session">🍪 Controle de Sessão e Cookies (GET)</a></li>
+        <li>
+            ⚠️ Testes com Status HTTP (GET)<br>
+            <a href="status?code=200">200 OK</a> | 
+            <a href="status?code=404">404 Not Found</a> | 
+            <a href="status?code=500">500 Internal Server Error</a>
+        </li>
+        <li><a href="methods" onclick="fetch('methods', {method: 'OPTIONS'}).then(r => r.text()).then(t => alert(t)); return false;">📑 Métodos Suportados (OPTIONS)</a></li>
+    </ul>
+</body>
+</html>
